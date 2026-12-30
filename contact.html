@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | ILYA YAGHMAEI</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html">ILYA<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="index.html" data-i18n="home">Home</a>
+        <a href="about.html" data-i18n="about">About</a>
+        <a href="skills.html" data-i18n="skills">Skills</a>
+        <a href="projects.html" data-i18n="projects">Projects</a>
+        <a class="active" href="contact.html" data-i18n="contact">Contact</a>
+      </div>
+      <button class="language-toggle" id="languageToggle">فارسی</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-hero reveal">
+      <p class="eyebrow">04 / SAY HELLO</p>
+      <h1 data-i18n="contactTitle">LET'S <span>CONNECT.</span></h1>
+      <p class="lead" data-i18n="contactIntro">Have a question or want to get in touch? Find me through these platforms.</p>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2 data-i18n="contactHeadline">Let's make something <span>great.</span></h2>
+        <p class="muted" data-i18n="contactText">You can reach me through email or find my work and professional profile online.</p>
+      </div>
+
+      <div class="contact-cards reveal">
+        <article class="email-card">
+          <div class="contact-icon">✉</div>
+          <p class="eyebrow">EMAIL</p>
+          <a class="email-address" href="mailto:ilyayaghmayei@gmail.com">ilyayaghmayei@gmail.com</a>
+          <button class="button primary" data-copy-email data-i18n="copyEmail">Copy email</button>
+          <p class="copy-feedback" aria-live="polite"></p>
+        </article>
+
+        <a class="social-card" href="https://github.com/Ilyayaghmayei" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">GH</span>
+          <span><strong>GitHub</strong><small>github.com/Ilyayaghmayei</small></span>
+          <span class="social-arrow">↗</span>
+        </a>
+
+        <a class="social-card" href="https://www.linkedin.com/in/ilya-yaghmaei-0855a1442/" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">in</span>
+          <span><strong>LinkedIn</strong><small data-i18n="linkedinProfile">Professional profile</small></span>
+          <span class="social-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span data-year></span> ILYA YAGHMAEI</p>
+    <div class="footer-socials">
+      <a href="https://github.com/Ilyayaghmayei" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/ilya-yaghmaei-0855a1442/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:ilyayaghmayei@gmail.com">Email</a>
+    </div>
+    <a href="index.html" data-i18n="home">Home</a>
+  </footer>
+</body>
+</html>
